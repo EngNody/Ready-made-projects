@@ -1,0 +1,13 @@
+  Row2
+========
+
+        <Line isDashboard={true} />
+
+-----------------------------------------------------------------
+Line.jsx
+=========
+export default function Line({isDashboard=false}) {
+
+
+
+ axisLeft={{  legend:isDashboard?null: "count", legendOffset: -40 }}

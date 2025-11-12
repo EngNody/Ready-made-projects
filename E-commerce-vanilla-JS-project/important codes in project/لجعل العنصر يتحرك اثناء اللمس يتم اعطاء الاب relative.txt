@@ -1,0 +1,16 @@
+لجعل العنصر يتحرك اثناء اللمس يتم اعطاء الاب relative
+
+a{
+position : relative ;
+ top: 0;
+transition:0.3s
+ }
+
+a:hover {
+position : relative ;
+top: 3px;
+}
+
+
+اذا تم الغاء وجود position : relative ; في العنصر الاب لن يتحرك العنصر a
+

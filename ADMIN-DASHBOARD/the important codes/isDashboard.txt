@@ -1,0 +1,44 @@
+row3
+-----
+
+< Map isDashboard={true} />
+
+
+_______________________________________________________________
+
+map.jsx
+--------
+
+export default function Map({isDashboard =false}) {
+
+
+<div 
+// style={{height:isDashboard?"300px":"580px", width: isDashboard?"370px":'95vw',margin:"-20px", margin: 0, padding: 0}}
+style={{maxHeight:isDashboard?"300px":"580px", minWidth: isDashboard?"370px":'95vw',margin:"-20px", margin: 0, padding: 0}}
+>
+
+
+            projectionScale={isDashboard?70:120} // 🔥 عدّلي الرقم ده لتكبير/تصغير الخريطة
+
+
+     legends={
+            isDashboard?  [] :
+            [
+              {
+                  anchor: 'bottom-left',
+                  direction: 'column',
+                  justify: true,
+                  translateX: 20,
+                  translateY: -750,
+                  itemsSpacing: 0,
+                  itemWidth: 94,
+                  itemHeight: 18,
+                  itemDirection: 'left-to-right',
+                  // itemTextColor: '#444444',
+                  itemOpacity: 0.85,
+                  symbolSize: 18
+              }
+          ]}
+
+__________________________________________________________________
+

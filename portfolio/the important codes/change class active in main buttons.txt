@@ -1,0 +1,37 @@
+import React, { useState } from "react";
+
+
+
+export default function Main() {
+
+ const [currentActive, setcurrentActive] = useState("all");
+
+  return (
+
+     <section className="flex left-section">
+
+          <button
+            className={currentActive === "all" ? "active" : null}
+            onClick={() => {setcurrentActive("all");}}>    all projects   </button>
+==============================================================================================================
+          <button
+            onClick={() => {setcurrentActive("css");}}
+            className={currentActive === "css" ? "active" : null}>  Html & Css </button>
+===============================================================================================================
+          <button
+            className={currentActive === "java" ? "active" : null}
+            onClick={() => {setcurrentActive("java");}}>  Java Script   </button>
+===============================================================================================================
+          <button
+            className={currentActive === "react" ? "active" : null}
+            onClick={() => {setcurrentActive("react");}}>  React & MUI  </button>
+===============================================================================================================
+          <button
+            className={currentActive === "node" ? "active" : null}
+            onClick={() => {setcurrentActive("node");}}>  Node & Express </button>
+
+        </section>
+
+
+
+

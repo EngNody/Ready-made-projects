@@ -1,0 +1,31 @@
+
+1-vite == https://vite.dev/guide/
+ ===>     npm create vite@latest
+npx degit user/project#main my-project
+cd my-project
+
+npm install
+npm run dev
+
+
+
+2-Install Material UI  ==   https://mui.com/material-ui/getting-started/installation/
+
+===> npm install @mui/material @emotion/react @emotion/styled
+
+
+3- create jsconfig.json file  ===> for marks errors in my project
+
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "jsx": "react-jsx",
+    "baseUrl": "src",
+    "resolveJsonModule": true,
+    "lib": ["es6", "dom", "es2017"]
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "build"]
+}
+
+ 

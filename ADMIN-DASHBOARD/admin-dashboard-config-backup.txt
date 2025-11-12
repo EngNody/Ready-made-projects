@@ -1,0 +1,140 @@
+🧩 package.json
+{
+  "name": "admin-dashboard",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fullcalendar/core": "^6.1.19",
+    "@fullcalendar/daygrid": "^6.1.19",
+    "@fullcalendar/interaction": "^6.1.19",
+    "@fullcalendar/react": "^6.1.19",
+    "@fullcalendar/timegrid": "^6.1.19",
+    "@mui/icons-material": "^7.3.2",
+    "@mui/material": "^7.3.4",
+    "@mui/x-data-grid": "^8.13.1",
+    "@mui/x-date-pickers": "^8.12.0",
+    "@nivo/bar": "^0.99.0",
+    "@nivo/core": "^0.99.0",
+    "date-fns": "^4.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-hook-form": "^7.64.0",
+    "react-router-dom": "^7.9.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@
+=======================================================
+
+⚙️ vite.config.js
+
+
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react-swc'
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 5173,
+    open: true
+  },
+  resolve: {
+    alias: {
+      '@': '/src'
+    }
+  }
+})
+
+
+==========================================================
+
+🧠 eslint.config.js
+
+
+import js from '@eslint/js'
+import globals from 'globals'
+import reactHooks from 'eslint-plugin-react-hooks'
+import reactRefresh from 'eslint-plugin-react-refresh'
+
+export default [
+  js.configs.recommended,
+  {
+    files: ['**/*.{js,jsx}'],
+    languageOptions: {
+      ecmaVersion: 2020,
+      globals: globals.browser
+    },
+    plugins: {
+      'react-hooks': reactHooks,
+      'react-refresh': reactRefresh
+    },
+    rules: {
+      'react-hooks/rules-of-hooks': 'error',
+      'react-hooks/exhaustive-deps': 'warn'
+    }
+  }
+]
+
+
+===========================================================
+
+🧭 jsconfig.json
+
+
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "jsx": "react-jsx",
+    "baseUrl": "src",
+    "resolveJsonModule": true,
+    "lib": ["es6", "dom", "es2017"]
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "build"]
+}
+
+
+
+
+
+================================================
+
+rd /s /q node_modules
+del package-lock.json
+rd /s /q .vite
+rd /s /q dist
+rd /s /q "%AppData%\npm-cache"
+
+
+
+npm install react@18.3.1 react-dom@18.3.1
+npm install @mui/material@5.15.21 @mui/icons-material@5.15.21 @mui/x-data-grid@6.21.1
+npm install @nivo/bar@0.83.0 @nivo/core@0.83.0
+npm install vite@5.2.12 --save-dev
+npm install @vitejs/plugin-react-swc --save-dev
+
+
+npm uninstall react react-dom @types/react @types/react-dom
+npm install react@18.3.1 react-dom@18.3.1 @types/react@18.3.1 @types/react-dom@18.3.1
+
+
+npm install
+npm run dev
+
+
+
+
+
+
+
+
+

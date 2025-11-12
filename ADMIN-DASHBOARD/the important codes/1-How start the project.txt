@@ -1,0 +1,75 @@
+
+1-vite == https://vite.dev/guide/
+ ===>     npm create vite@latest
+npx degit user/project#main my-project
+cd my-project
+
+npm install
+npm run dev
+
+
+
+2-Install Material UI  ==   https://mui.com/material-ui/getting-started/installation/
+
+===> npm install @mui/material @emotion/react @emotion/styled
+
+
+3- create jsconfig.json file  ===> for marks errors in my project
+
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "jsx": "react-jsx",
+    "baseUrl": "src",
+    "resolveJsonModule": true,
+    "lib": ["es6", "dom", "es2017"]
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "build"]
+}
+
+ 
+4-#10 Deploy React App on Firebase Hosting
+npm run build
+إتبع هذه الخطوات
+الفيديو
+firebase.com
+
+--------------الخطوات--------------
+🔥 خطوات رفع الموقع على استضافة مجانية firebase hosting
+
+هذه الخطوات للمرة الأولى فقط ولكن عند تعديل الموقع في المستقبل تكون الخطوات أقل.
+
+1️⃣ download cmder from Cmder.App
+
+2️⃣ download nodejs from Nodejs.Org
+
+3️⃣ go to command prompt and
+
+npm install -g firebase-tools
+
+
+4️⃣ firebase login
+
+5️⃣ cd مكان الفولدر الخام بالملفات
+(يعني انتقلي للمجلد اللي فيه ملفات المشروع)
+
+6️⃣ firebase init
+
+7️⃣ move all the files to public folder
+(انقلي ملفات الموقع إلى فولدر public)
+
+8️⃣ use
+
+firebase serve
+
+
+to test your website before deploying
+
+9️⃣ firebase deploy
+-----------------------------------------------------
+
+
+admin-dashboard-45d2e.web.app
+
+https://admin-dashboard-45d2e.web.app/

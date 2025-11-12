@@ -1,0 +1,72 @@
+React Admin Dashboard
+
+
+
+👉 YouTube video: https://www.youtube.com
+
+👉 Inspiration from YouTube
+Build a COMPLETE React Admin Dashboard App | React, Material UI, Data Grid, Light & Dark Mode
+https://www.youtube.com/watch?v=wYpCWwD1oz0
+
+👉 Create react app using vite
+https://vite.dev/guide/
+
+👉 Design using Material ui
+https://mui.com/material-ui/customization/default-theme/
+
+👉 Routing using react-router-dom
+https://reactrouter.com/start/framework/installation
+
+👉 Validation usingReact Hook Form
+https://react-hook-form.com/
+
+👉 Calendar usingfullcalendar.io
+https://fullcalendar.io/docs/react
+
+👉 Charts usingnivo
+https://nivo.rocks/pie/
+
+👉 Deploy project (FREE) onfirebase
+https://console.firebase.google.com/u/0/project/admin-dashboard-45d2e/hosting/sites/admin-dashboard-45d2e
+
+👉 Downloadfinal project
+https://github.com/alielrayes/React-Admin-Dashboard/tree/master  ==> github
+https://github.com/alielrayes/React-Admin-Dashboard.git
+
+👉 Live Project
+
+
+Project Console: 
+
+https://console.firebase.google.com/project/react-portfolio-a24ab/overview
+
+
+Hosting URL:
+
+https://react-portfolio-a24ab.web.app
+
+
+
+
+
+
+
+phone regex javascript for validation . name, password, phone, email
+
+
+
+
+
+
+
+
+
+
+
+
+ // "@nivo/heatmap": "^0.99.0",
+    // "@nivo/line": "^0.99.0",
+    // "@nivo/pie": "^0.99.0",
+@nivo/bar
+
+@nivo/core

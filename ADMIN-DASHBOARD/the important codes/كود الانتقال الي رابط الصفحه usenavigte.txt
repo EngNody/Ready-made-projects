@@ -1,0 +1,42 @@
+import * as React from "react";
+import Button from "@mui/material/Button";
+import { useNavigate } from "react-router-dom";
+
+export default function Example() {
+
+  const navigate = useNavigate();     <========  hook
+
+  return (
+    <Button variant="contained" onClick={() => navigate("/dashboard")}>
+      Go to Dashboard
+    </Button>
+  );
+}
+
+
+
+
+إذن:
+
+🟢 استخدمي MUI للـ UI.
+
+🟢 واستخدمي React Router للتنقل بين الصفحات (وهو اللي فيه useNavigate).
+
+
+---------------------------------------------------------------------
+لماذا لا اجد use navigate في الموقع الرسمي MUI??????
+ChatGPT said:
+
+تمام 👌 سؤال ممتاز!
+
+📌 السبب:
+useNavigate مش تبع MUI أصلاً، هو Hook تابع لمكتبة React Router v6.
+
+MUI = مكتبة UI (تصميم واجهات: أزرار، AppBar، Drawer، ألوان… إلخ).
+
+React Router = مكتبة التوجيه (Routing) في React (تغيير الصفحات بدون refresh).
+
+يعني لو بتدوري على useNavigate في موقع MUI مش هتلاقيه، لأنه موجود في الموقع الرسمي لـ React Router:
+👉 https://reactrouter.com/en/main/hooks/use-navigate
+
+🔹 مثال عملي (مع MUI

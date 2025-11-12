@@ -1,0 +1,84 @@
+1- انشاء ملف pages داخل src وبداخلها يتم انشاء ملف لكل صحه 
+
+src ===>  pages ===>contact ===>contact.jsx
+                            l==>contact.css
+
+-------------------------------------------------------
+app.jsx 
+========
+
+{/* for examble */}
+
+  <div style={{ padding: 20 }}>
+<DrawerHeader/>  =====================> لترك مسافات مكان شريط العنوان topbar 
+<Outlet/>   ==========================> لاحبار الصفحه ان هذا البند سيكون متغيرا بتغيير الصفحات
+
+        <h1>🌗 {mode.toUpperCase()} Mode</h1>
+        <p>جربي تضغطي على الأيقونة للتبديل بين Light/Dark</p>
+      </div>
+
+------------------------------------------------------------------------------------------------------------------------------------------
+✅ <DrawerHeader /> مجرد div معمول له style عشان يضبط الـ layout مع الـ AppBar والـ Drawer.
+-------------------------------------------------------------------------------------------------------------------------------------------
+const DrawerHeader = styled('div')(({ theme }) => ({
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'flex-end',
+  padding: theme.spacing(0, 1),
+  // ضروري عشان المحتوى ما يختفيش ورا الـ AppBar
+  ...theme.mixins.toolbar,
+}));
+------------------------------------------------------------------------------------------------------
+
+
+main.jsx
+----------------
+
+import App from "./App";        // ملف الـ Root الأساسي
+import Dashboard from "./pages/Dashboard/Dashboard"; // مثال لصفحة داخلية
+
+
+
+const router = createBrowserRouter(
+  createRoutesFromElements(
+    <Route path="/" element={<App />}>
+      <Route index element={<Dashboard />} />    اول عنصر فقط توضع index ===>  /
+             =====                   
+      <Route path="/Team" element={<Team/>} /> 
+      <Route path="/Contacts" element={<Contacts/>} /> 
+      {/* <Route index element={<Dashboard />} />  */}
+      {/* تقدر تضيف باقي الصفحات هنا */}
+    </Route>
+  )
+);
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <RouterProvider router={router} />
+  </React.StrictMode>
+);
+
+--------------------------------------------------------------------
+sidebar.jsx
+-----------
+يتم ملئ خانات ال path من ال array 
+
+const Array1=[
+  {"text":"Dashboard","icon": <HomeOutlined/> ,"path":"/"},
+  {"text":"Manage Team","icon": <GroupOutlined/> ,"path":"/Team"},
+  {"text":"Contacts Information","icon": <ContactsOutlined/> ,"path":"/Contacts"},
+  {"text":"Invoices Balances","icon": <ReceiptOutlined/> ,"path":"/Invoices"},
+]
+
+
+
+
+
+
+
+
+
+
+
+
+

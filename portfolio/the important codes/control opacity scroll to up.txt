@@ -1,0 +1,41 @@
+
+function App() {
+
+useEffect(() => {
+  
+  window.addEventListener("scroll" ,() => {
+    // console.log(window.scrollY)
+    if (window.scrollY > 300 ) {
+      setshowscrollbtn(1)
+    }else{
+      setshowscrollbtn(0)
+    }
+  }
+  )
+
+}, []);
+
+  const [showscrollbtn, setshowscrollbtn] = useState(0);
+
+
+
+
+  return (
+
+  <a  style={{opacity:`${showscrollbtn}`,transition:"3s"}} href="#up">      My way
+  <a  style={{opacity: showscrollbtn? 1 : 0 ,transition:"3s"}} href="#up">  Ali way
+
+  <button className="scroll2top icon-keyboard_arrow_up"></button>
+  
+</a>
+
+
+
+
+
+{/*   const [showscrollbtn, setshowscrollbtn] = useState(false); */}
+{/* { showscrollbtn  && ( */}
+{/* تم اهمال وضع ال button هنا لان تاثير transition لن يظهر في هذه الطريقه */}
+ {/* )} */}
+
+)

@@ -1,0 +1,51 @@
+الصفحه الرئيسيه
+https://spotlight.tailwindui.com/
+
+
+موقع لتحويل الصوره لدائريه
+https://crop-circle.imageonline.co/\\
+
+
+والخطوط من google fonts
+
+
+تحميل الايقونات منicomoon
+تتميز عن باقي المكتبات ان باقي المكتبات تحتاج الي استدعاء لكامل البرنامجمثل ال fontawesame !!!!!!!!!
+لكنicomoon تختار بعض الايقونات فقط !!!!!!!!!!!
+
+
+
+TEMP MAIL لتجربه بريد عشوائي 
+https://temp-mail.org/en/view/68d63d850e6ae400afdc0b1d
+
+
+
+Formspree  من ايميلات العملاء form  موقع لارسال واستقبال بيانات ال 
+https://formspree.io/forms/mnngnrjq/integration
+
+
+
+LottieFiles
+lottie web for animation !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+https://lottiefiles.com/free-animations/developer?type=free
+https://lottiefiles.com/free-animations/email
+https://app.lottiefiles.com/?utm_medium=web&utm_source=auth&finish_register=true&cb_payload=eyJsb2dpbk1ldGhvZCI6InNvY2lhbCIsInByb3ZpZGVyIjoiZ29vZ2xlIn0%3D
+
+
+
+react filter animation framer motion ===============>  search
+https://motion.dev/docs/react#install
+
+نقل اكواد ال framer motin جاهزه الي صفحاتي codesandbox
+https://codesandbox.io/p/sandbox/react-filter-animation-framer-motion-forked-qsg4he?file=%2Fsrc%2FApp.js%3A55%2C11
+
+
+
+
+firebase hosting  لنشر الموقع مجانا
+https://console.firebase.google.com/u/0/project/react-portfolio-a24ab/overview
+
+
+
+
+
